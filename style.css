@@ -1,0 +1,115 @@
+:root{
+  --bg:#ffffff;
+  --title:#000;
+  --axis:#111;
+  --grid: rgba(255,255,255,0.75);
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  color:#111;
+}
+
+.wrap{
+  max-width:980px;
+  margin:24px auto 40px;
+  padding:0 16px;
+}
+
+h1{
+  margin:0 0 14px;
+  text-align:center;
+  letter-spacing:1px;
+  font-weight:800;
+  font-size:34px;
+  color:var(--title);
+  text-transform:uppercase;
+}
+
+svg{
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+/* Tooltip */
+.tooltip{
+  position:absolute;
+  pointer-events:none;
+  opacity:0;
+  transform: translateY(6px);
+  background: rgba(15, 23, 42, 0.96);
+  color:#fff;
+  padding:10px 12px;
+  border-radius:10px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+  font-size:13px;
+  line-height:1.35;
+  min-width:230px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.tooltip .tt-title{
+  font-weight:800;
+  font-size:13px;
+  margin-bottom:6px;
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+}
+.tooltip .pill{
+  font-size:11px;
+  padding:2px 8px;
+  border-radius:999px;
+  background: rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.92);
+  white-space:nowrap;
+}
+.tooltip .row{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  margin:2px 0;
+  color: rgba(255,255,255,0.92);
+}
+.tooltip .row span:first-child{
+  color: rgba(255,255,255,0.70);
+}
+
+/* cells */
+.cell{
+  cursor:pointer;
+  shape-rendering: crispEdges;
+}
+.cell.hovered{
+  stroke: rgba(255,255,255,0.95);
+  stroke-width:2.5px;
+  filter:url(#glow);
+}
+
+.axis text{
+  fill:#111;
+  font-size:16px;
+}
+.axis .domain{ display:none; }
+.axis line{ display:none; }
+
+.x-label{
+  font-size:22px;
+  font-weight:700;
+  fill:#111;
+}
+
+.legend-text{
+  font-size:18px;
+  fill:#111;
+  font-weight:500;
+}
+
+.legend-bar{
+  rx:8px;
+  ry:8px;
+}
